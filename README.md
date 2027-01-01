@@ -22,6 +22,15 @@ Extract the downloaded archive and run AMIPASS.
 
 Using the "Select firmware image..." button, point the tool to your BIOS dump and press "Recover password". The output window will show possible matches.
 
+## Building
+### Windows
+Install Visual Studio build tools, and from VS Tools Command Prompt run ``build_windows.bat``.
+
+### Linux
+With ``musl-tools`` installed, run ``CC=musl-gcc ./build_linux.sh --static``.
+
+### macOS
+With Xcode command line tools installed, run ``./build_macos.sh``.
 
 ## Acknowledgements
 EineWildeStehlampe - [AMITSEDecrypt Python script](https://www.badcaps.net/forum/troubleshooting-hardware-devices-and-electronics-theory/troubleshooting-laptops-tablets-and-mobile-devices/bios-requests-only/90500-amitsesetup-decryptor)
