@@ -1,6 +1,10 @@
 # AMIPASS - Recover AMI BIOS passwords from firmware dumps
 Tool for AMI BIOS password decryption. Based on AMITSEDecrypt by EineWildeStehlampe, clanked over to C by Claude.
 
+<img width="323" height="232" alt="AP_WIN" src="https://github.com/user-attachments/assets/e229b71a-bb3d-479f-af10-594f21395826" />
+<img width="323" height="232" alt="AP_MAC" src="https://github.com/user-attachments/assets/1bb832da-661e-4d84-bfb0-5f0bf5a5041d" />
+
+
 ## Disclaimer
 This tool is intended for legitimate recovery and maintenance of systems you own or are authorized to service. Do not use it to bypass access controls on systems without permission.
 
